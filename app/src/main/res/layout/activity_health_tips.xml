@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Health_Tips">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+   <TextView
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Healthy Recipes"
+       android:textSize="30sp"
+       android:textAlignment="center"
+       android:padding="10dp"
+       android:layout_marginTop="10dp"
+       android:textColor="#36958C"
+       android:textStyle="italic"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scaleType="centerCrop"
+        android:src="@drawable/image6"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="539dp"
+            android:text="Healthy Recipes\n\n1. Fruit Salads\n A mix of fresh fruits like apples and watermelons\n\n2.Plenty of water\n Drink alot of water to stay hydrated for good gut health\n\n3.Grilled Fish\n Provides omega-3 essential for brain development\n\n4.Plant Proteins\nEat foods like beans and peas with carbohydrates like rice for a healthy body.\n\n5.Whole wheat bread\nIt is most preferred to white bread due to fibre.You may use spreads like avocado alongside it to get healthy fats.  "
+            android:textColor="#3C978F"
+            android:textSize="25sp"
+            android:textStyle="italic"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

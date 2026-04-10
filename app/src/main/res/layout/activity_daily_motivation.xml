@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Daily_Motivation">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="QUOTES TO KEEP YOU GOING\n\n1.Small steps every day lead to big results\n\n\n2.Your body can stand almost anything. It’s your mind you have to convince.\n\n\n3.You don’t have to be extreme, just consistent\n\n\n4.Take it one day at a time.\n\n\n5.Progress, not perfection.\n\n\n6.Your mind is a powerful thing—feed it positivity."
+            android:textColor="#2CA3B3"
+            android:textStyle="italic"
+            android:textSize="25sp"
+            android:backgroundTint="@color/white"
+            android:textAlignment="center" />
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
